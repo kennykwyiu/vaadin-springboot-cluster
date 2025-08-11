@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <!-- Session clustering configuration -->
+    <Manager className="org.apache.catalina.ha.session.DeltaManager"
+             expireSessionsOnShutdown="false"
+             notifyListenersOnReplication="true"
+             notifySessionListenersOnReplication="true"
+             notifyContainerListenersOnReplication="true"/>
+    
+    <!-- Resource configuration if needed -->
+    <!-- 
+    <Resource name="jdbc/VaadinDB" 
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxTotal="20" 
+              maxIdle="5"
+              maxWaitMillis="10000"
+              username="dbuser" 
+              password="dbpass"
+              driverClassName="com.mysql.cj.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/vaadindb"/>
+    -->
+</Context>
+
